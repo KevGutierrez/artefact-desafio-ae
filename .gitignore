@@ -1,0 +1,6 @@
+*.duckdb
+*.db
+*.csv
+*.xlsx
+*.wal
+/data

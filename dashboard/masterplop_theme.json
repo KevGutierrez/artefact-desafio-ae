@@ -1,0 +1,7 @@
+{
+  "name": "Masterplop",
+  "dataColors": ["#1A56DB", "#7C3AED", "#FBBF24", "#6B8FE8", "#A98BF0", "#FCD670", "#374151", "#9CA3AF"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#1A56DB"
+}
